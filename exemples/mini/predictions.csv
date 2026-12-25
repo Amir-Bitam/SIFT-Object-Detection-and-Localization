@@ -1,0 +1,5 @@
+scene,object,x,y,w,h,score
+s1.png,Bol Jaune,2,0,10,10,12
+s1.png,Mug Blanc,20,0,10,10,8
+s2.png,Bol Jaune,0,0,10,10,19
+s2.png,Mug Blanc,80,0,10,10,5
